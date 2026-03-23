@@ -6,43 +6,108 @@
 
 <style>
 body {
-  background: linear-gradient(135deg,#0f172a,#020617);
-  color: white;
-  text-align: center;
+  margin: 0;
   font-family: Arial;
+  background: linear-gradient(180deg,#0b0f1a,#1a0028);
+  color: white;
 }
 
-.box {
-  margin-top: 60px;
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #0f172a;
 }
 
-img {
-  width: 120px;
-  border-radius: 20px;
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
-h1 {
-  margin-top: 10px;
+.logo img {
+  width: 40px;
+  border-radius: 10px;
 }
 
-p {
+.download-top {
+  background: orange;
+  padding: 10px 15px;
+  border-radius: 10px;
+  color: black;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 30px 15px;
+}
+
+.hero h1 {
+  font-size: 28px;
+  color: orange;
+}
+
+.hero p {
   color: #cbd5e1;
 }
 
-.btn {
-  display: inline-block;
-  margin-top: 20px;
-  padding: 14px 25px;
-  background: #22c55e;
+.main-btn {
+  display: block;
+  margin: 20px auto;
+  background: linear-gradient(90deg,#ff8c00,#ffb347);
+  padding: 15px;
+  width: 80%;
+  border-radius: 12px;
+  text-decoration: none;
   color: black;
   font-weight: bold;
-  text-decoration: none;
-  border-radius: 10px;
-  font-size: 16px;
 }
 
-.btn:hover {
-  background: #16a34a;
+/* CARD */
+.card {
+  background: #1f2937;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+/* SECTION TITLE */
+.title {
+  text-align: center;
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+/* LIST */
+.list {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  border-bottom: 1px solid #374151;
+}
+
+/* STATS */
+.stats {
+  text-align: center;
+  margin: 20px;
+  background: #1f2937;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.stats h2 {
+  color: orange;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  color: gray;
+  margin: 20px;
 }
 </style>
 
@@ -50,18 +115,84 @@ p {
 
 <body>
 
-<div class="box">
-  <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png">
+<!-- HEADER -->
+<div class="header">
+  <div class="logo">
+    <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png">
+    <b>Strike 20</b>
+  </div>
 
-  <h1>Strike 20</h1>
-
-  <p>🔥 Action Shooting Game<br>
-  Download latest version now</p>
-
-  <a href="https://fs.digicroz.com/battlestrikex-bucketx/apper/strike-20/apk-builds/strike-20-v1.apk" class="btn">
-    Download APK
+  <a href="https://fs.digicroz.com/battlestrikex-bucketx/apper/strike-20/apk-builds/strike-20-v1.apk" class="download-top">
+    Download
   </a>
+</div>
 
+<!-- HERO -->
+<div class="hero">
+  <h1>Play. Win. Repeat.</h1>
+  <p>Join Strike 20 tournaments — Fast payouts, 100% fair play</p>
+
+  <a href="https://fs.digicroz.com/battlestrikex-bucketx/apper/strike-20/apk-builds/strike-20-v1.apk" class="main-btn">
+    ⬇ Download App
+  </a>
+</div>
+
+<!-- WITHDRAWALS -->
+<div class="card">
+  <h3>Recent Withdrawals</h3>
+
+  <div class="list"><span>Player1</span><span>₹100</span></div>
+  <div class="list"><span>Rahul</span><span>₹250</span></div>
+  <div class="list"><span>Aman</span><span>₹500</span></div>
+  <div class="list"><span>Vikas</span><span>₹300</span></div>
+</div>
+
+<!-- TOURNAMENT -->
+<div class="title">Tournament Modes</div>
+
+<div class="card">
+  <b>1v1 Duels</b>
+  <p>Quick matches with instant winners</p>
+</div>
+
+<div class="card">
+  <b>BR Survival</b>
+  <p>Top players win big rewards</p>
+</div>
+
+<!-- HOW IT WORKS -->
+<div class="title">How it Works</div>
+
+<div class="card">
+  <b>1 — Register</b>
+  <p>Create account with mobile number</p>
+</div>
+
+<div class="card">
+  <b>2 — Join Match</b>
+  <p>Select match & pay entry fee</p>
+</div>
+
+<div class="card">
+  <b>3 — Win & Withdraw</b>
+  <p>Get instant rewards</p>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+  <h2>100,000+</h2>
+  <p>Total Users</p>
+
+  <h2>5,00,000+</h2>
+  <p>Matches Played</p>
+
+  <h2>₹10,00,000+</h2>
+  <p>Total Winnings</p>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  © 2026 Strike 20
 </div>
 
 </body>
